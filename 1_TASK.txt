@@ -1,0 +1,67 @@
+# Data Cleaning Project – Netflix Titles Dataset
+
+## Overview
+
+This project involves cleaning and preprocessing the **Netflix Titles** dataset to prepare it for further analysis. The dataset contains information about movies and TV shows available on Netflix, including title, type, cast, director, country, release year, and more.
+
+---
+
+## Dataset
+
+- **File Used**: `netflix_titles.csv`
+
+---
+
+## Objectives
+
+- Handle missing values  
+- Standardize text formatting  
+- Convert date columns to datetime objects  
+- Normalize column names  
+- Remove duplicate records  
+- Prepare a clean, structured dataset for analysis
+
+---
+
+## Tools Used
+
+- Python 3  
+- Pandas  
+- NumPy
+
+---
+
+## Cleaning Steps
+
+1. Dropped rows with excessive missing values  
+2. Filled missing object-type fields with their mode  
+3. Filled missing numeric-type fields with their median  
+4. Removed duplicate rows  
+5. Converted string columns to lowercase and trimmed whitespace  
+6. Standardized column names to lowercase with underscores  
+7. Converted applicable columns to datetime format (e.g., `release_date`)  
+8. Converted `age` column (if present) to numeric type
+
+---
+
+## Output
+
+- Cleaned dataset saved as: `cleaned_dataset.csv`  
+- Final shape, data types, and sample output printed to console
+
+---
+
+## File Contents
+
+| File Name            | Description                        |
+|----------------------|------------------------------------|
+| `netflix_titles.csv` | Raw dataset (input)                |
+| `cleaned_dataset.csv`| Cleaned dataset (output)           |
+| `cleaning_script.py` | Python script used for processing  |
+| `README.md`          | Project summary and explanation    |
+
+---
+
+## License
+
+This dataset is used for academic and learning purposes only.
